@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+    <Tracking>
+        <ImageTarget name="Multi_target_2.Bottom" size="1.000000 1.000000"/>
+        <ImageTarget name="Multi_target_2.Back" size="1.000000 1.000000"/>
+        <ImageTarget name="Multi_target_2.Left" size="1.000000 1.000000"/>
+        <ImageTarget name="Multi_target_2.Front" size="1.000000 1.000000"/>
+        <ImageTarget name="Multi_target_2.Top" size="1.000000 1.000000"/>
+        <ImageTarget name="Multi_target_2.Right" size="1.000000 1.000000"/>
+        <ImageTarget name="QR_Code_project.Bottom" size="1.000000 1.000000"/>
+        <ImageTarget name="QR_Code_project.Back" size="1.000000 1.000000"/>
+        <ImageTarget name="QR_Code_project.Left" size="1.000000 1.000000"/>
+        <ImageTarget name="QR_Code_project.Front" size="1.000000 1.000000"/>
+        <ImageTarget name="QR_Code_project.Top" size="1.000000 1.000000"/>
+        <ImageTarget name="QR_Code_project.Right" size="1.000000 1.000000"/>
+        <MultiTarget name="Multi_target_2">
+            <Part name="Multi_target_2.Left" translation="-0.5 0 0" rotation="AD: 0 1 0 -90"/>
+            <Part name="Multi_target_2.Right" translation="0.5 0 0" rotation="AD: 0 1 0 90"/>
+            <Part name="Multi_target_2.Front" translation="0 0 0.5" rotation="AD: 1 0 0 0"/>
+            <Part name="Multi_target_2.Back" translation="0 0 -0.5" rotation="AD: 0 1 0 180"/>
+            <Part name="Multi_target_2.Top" translation="0 0.5 0" rotation="AD: 1 0 0 -90"/>
+            <Part name="Multi_target_2.Bottom" translation="0 -0.5 0" rotation="AD: 1 0 0 90"/>
+        </MultiTarget>
+        <MultiTarget name="QR_Code_project">
+            <Part name="QR_Code_project.Left" translation="-0.5 0 0" rotation="AD: 0 1 0 -90"/>
+            <Part name="QR_Code_project.Right" translation="0.5 0 0" rotation="AD: 0 1 0 90"/>
+            <Part name="QR_Code_project.Front" translation="0 0 0.5" rotation="AD: 1 0 0 0"/>
+            <Part name="QR_Code_project.Back" translation="0 0 -0.5" rotation="AD: 0 1 0 180"/>
+            <Part name="QR_Code_project.Top" translation="0 0.5 0" rotation="AD: 1 0 0 -90"/>
+            <Part name="QR_Code_project.Bottom" translation="0 -0.5 0" rotation="AD: 1 0 0 90"/>
+        </MultiTarget>
+    </Tracking>
+</QCARConfig>
